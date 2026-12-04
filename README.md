@@ -7,12 +7,12 @@ EpicClinical Web est un portail EHR (Electronic Health Record) sécurisé et per
 ## Le Plan Réalisé (Roadmap Technique)
 
 Toutes les étapes du projet ont été complétées avec succès :
-1. **Étape 1 : Fondations et Architecture** ✅ (React, Node.js, Express, PostgreSQL, Docker)
-2. **Étape 2 : Authentification et Sécurité (RBAC)** ✅ (Gestion des Rôles : Médecin, Infirmier, Réceptionniste)
-3. **Étape 3 : Agenda de la Clinique** ✅ (Prise, modification et annulation sécurisée de rendez-vous)
-4. **Étape 4 & 4.5 : Dossiers Patients Clinique & Archivage** ✅ (Coordonnées complètes, archivage conforme et sécurité HIPAA)
-5. **Étape 5 & 6 : Notes Cliniques & Prescriptions** ✅ (Timeline des visites et gestion d'ordonnances)
-6. **Étape 8 : Refonte Visuelle et Design Premium** ✅ (Polices Google Fonts, thème Indigo/Cyan, micro-animations, verre dépoli)
+1. **Étape 1 : Fondations et Architecture**  (React, Node.js, Express, PostgreSQL, Docker)
+2. **Étape 2 : Authentification et Sécurité (RBAC)**  (Gestion des Rôles : Médecin, Infirmier, Réceptionniste)
+3. **Étape 3 : Agenda de la Clinique**  (Prise, modification et annulation sécurisée de rendez-vous)
+4. **Étape 4 & 4.5 : Dossiers Patients Clinique & Archivage**  (Coordonnées complètes, archivage conforme et sécurité HIPAA)
+5. **Étape 5 & 6 : Notes Cliniques & Prescriptions**  (Timeline des visites et gestion d'ordonnances)
+6. **Étape 8 : Refonte Visuelle et Design Premium** (Polices Google Fonts, thème Indigo/Cyan, micro-animations, verre dépoli)
 
 
 ---
